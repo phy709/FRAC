@@ -1,0 +1,11 @@
+-r requirements.txt
+peft==0.17.1
+xtuner==0.1.23
+mmengine==0.10.7
+deepspeed==0.16.7
+datasets==4.2.0
+lagent==0.2.2
+scikit-image==0.25.2
+tiktoken==0.12.0
+transformers-stream-generator==0.0.5
+pyarrow==21.0.0
